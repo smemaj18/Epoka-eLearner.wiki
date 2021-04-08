@@ -1,0 +1,16 @@
+### **WEEK 2**
+* The name of the project will be "Epoka eLearner"
+* The git accounts were created and connected 
+* Assigned the tasks to each member
+* had a discussion whether the project would be an app or a webpage
+* Discussed about what we want to include in our system
+ 
+
+
+### **WEEK 1**
+*  Decided Sonia to be the leader of the group
+*  Discussed on the programming languages and frameworks
+*  Decided on using Django framework and CSS,HTML,JS as frontend
+*  Each member's task for this week was learning about git
+* Two topics were discussed as project ideas
+
