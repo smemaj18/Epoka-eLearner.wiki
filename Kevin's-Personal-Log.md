@@ -10,4 +10,5 @@
 
 * Decided on the name of the project - **Epoka eLearner**
 * Opened a github account.
-* Assigned a task to each member. 
+* Assigned a task to each member.
+* Discussed some of the functions we want the application to have. 
