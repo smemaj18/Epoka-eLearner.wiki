@@ -1,1 +1,1 @@
-Welcome to the LMS wiki!
+Welcome to the Epoka eLearner wiki!
