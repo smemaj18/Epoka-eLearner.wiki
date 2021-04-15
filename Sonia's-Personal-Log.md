@@ -1,6 +1,6 @@
 ## Week 3
 * We decided to have two meetings this week. For the first meeting, we decided to develop a mobile application rather than a web application.
-* We needed some help from the ICTC office for this application so I had a meeting with Kevin and one of the employees that taught us mobile development with Flutter. After consulting with him we had another meeting with the group.
+* We needed some help from the ICTC office for this application so I had a meeting with Kevin and one of the employees that taught us mobile development with Flutter for our internship. After consulting with him we had another meeting with the group.
 * I looked at the previous applications I have developed with Flutter to brush up on my skills.
 * I have also looked into designing the general interface for the application.
 
