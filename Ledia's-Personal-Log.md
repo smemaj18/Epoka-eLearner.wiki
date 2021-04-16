@@ -1,3 +1,11 @@
+### **WEEK 3**
+* This week we had two meetings
+* During the first part of the week I watched tutorials and tried programming with flatter and dart
+* Created a sample UI design to implement on our code and se how it ran 
+* After the sketches being ready, we will start with the coding part.
+
+
+
 ### **WEEK 2**
 * The name of the project will be "Epoka eLearner"
 * The git accounts were created and connected 
