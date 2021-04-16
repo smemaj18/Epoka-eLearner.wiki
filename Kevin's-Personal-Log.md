@@ -1,4 +1,9 @@
-# WEEK 2
+# Week 3
+
+* Decided to develop a mobile application using flutter.
+* I have been researching about flutter and I have reached to create some apps  
+
+# Week 2
 
 * Decided on the name of the project - **Epoka eLearner**
 * Opened a github account.
@@ -6,7 +11,7 @@
 * Discussed some of the functions we want the application to have. 
 
 
-# WEEK 1
+# Week 1
 
 * Decided on the leader.
 * We agreed on two topics regarding the project's ideas that were discussed.
