@@ -1,3 +1,9 @@
+# Week 3 
+* Participated in two meetings, one organized 11.04.2021 and the other was organized on 15.04.2021
+* In the first meeting we reached the conclusion that it was better to develop a mobile application.
+* I studied some tutorials, researched some studies and started programming with flatter and dart.
+* In the second meeting we discussed about a sample UI design to our code that will serve like a sketch before the start of the coding part. 
+
 # Week 2
 
 * We decided, We will be working on the **Learning Management System (LMS)** Project Idea, since we're building a service for Epoka University.
