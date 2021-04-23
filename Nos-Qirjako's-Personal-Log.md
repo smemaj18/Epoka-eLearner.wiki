@@ -1,3 +1,16 @@
+# **Week 3**
+* Discussed about the requirements
+* Talked about the idea of applications, the number of pages and some sketches
+* I looked into some tutorials with Dart language on youtube.
+
+# **Week 3**
+
+* This week we had two meetings
+* During the first part of the week I watched tutorials and tried programming with flatter
+* I started programming with dart.
+* Watched some videos to learn how to work with the front end and make some practice.
+* After the sketches being ready, we will start with the coding part.
+
 # **Week 2**
 
 * First we decided that the name of the project will be "Epoka eLearner"
