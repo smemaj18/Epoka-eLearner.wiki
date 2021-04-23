@@ -1,4 +1,11 @@
+# Week 4 
+
+* Discussed on the meeting about the requirements of the project together with the other group members.
+* Researched and studied tutorials on flutter and dart, also practiced some of the examples online.
+* Worked on a questionnaire, that will be directed to Students and Professors, to collect more useful information.(The information will be used to determinate the features and layout of the mobile application)
+
 # Week 3 
+
 * Participated in two meetings, one organized 11.04.2021 and the other was organized on 15.04.2021
 * In the first meeting we reached the conclusion that it was better to develop a mobile application.
 * I studied some tutorials, researched some studies and started programming with flatter and dart.
