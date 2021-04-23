@@ -1,3 +1,11 @@
+### **WEEK 4**
+* This week I watched many tutorials on flutter more about front end, since I am part of the front end team.
+* I have practiced tutorials and tried some samples, but nothing too concrete until the sketches are ready.
+* Worked on the requirements together with the other group members.
+* On the meetings we discussed about requirements and how the work would go on.
+
+
+
 ### **WEEK 3**
 * This week we had two meetings
 * During the first part of the week I watched tutorials and tried programming with flatter and dart
