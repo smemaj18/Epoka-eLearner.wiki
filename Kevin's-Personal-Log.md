@@ -1,3 +1,10 @@
+# Week 4
+
+* Discussed the requirements together with the other group members.
+* Created an idea of how the application will look like.
+* I have been researching how to connect flutter with PHP Mysql rest API and I have reached to create a Note app
+
+
 # Week 3
 
 * Decided to develop a mobile application using flutter.
