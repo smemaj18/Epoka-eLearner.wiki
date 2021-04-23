@@ -1,3 +1,10 @@
+## Week 4
+* This week we discussed mostly the requirements. 
+* We created an idea of how the application will look like. I am still finishing the sketches.
+* I looked into tutorials on Dart language on youtube.
+* I also started a short course on Pluralsight about creating a connected app with Flutter.
+* During the tutorials, I tried the code myself on Android Studio.
+
 ## Week 3
 * We decided to have two meetings this week. For the first meeting, we decided to develop a mobile application rather than a web application.
 * We needed some help from the ICTC office for this application so I had a meeting with Kevin and one of the employees that taught us mobile development with Flutter for our internship. After consulting with him we had another meeting with the group.
