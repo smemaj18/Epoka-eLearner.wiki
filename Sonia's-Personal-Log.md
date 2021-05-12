@@ -1,3 +1,7 @@
+## Week 6
+* This week I worked mostly with Firebase. I created a test application and tried the Firebase realtime database.
+* I also worked a bit on the non-functional requirements. 
+
 ## Week 4
 * This week we discussed mostly the requirements. 
 * We created an idea of how the application will look like. I am still finishing the sketches.
