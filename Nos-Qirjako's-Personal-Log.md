@@ -1,3 +1,8 @@
+# **Week 6**
+* I chose to work on profile, grades and attendance front end.
+* Finished the profile screen
+
+
 # **Week 4**
 * Discussed about the requirements
 * Talked about the idea of applications, the number of pages and some sketches
