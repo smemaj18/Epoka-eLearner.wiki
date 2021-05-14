@@ -1,11 +1,16 @@
+## Week 7
+* This week I worked on the sketches for the application.
+* I also uploaded the completed first draft of the requirements specifications and I added the user case scenarios.
+* I also worked a bit on the other diagrams, that will be uploaded later this week.
+
 ## Week 6
-* This week I worked mostly with Firebase. I created a test application and tried the Firebase realtime database.
+* This week I worked mostly with Firebase. I created a test application and tried the Firebase Realtime database.
 * I also worked a bit on the non-functional requirements. 
 
 ## Week 4
 * This week we discussed mostly the requirements. 
 * We created an idea of how the application will look like. I am still finishing the sketches.
-* I looked into tutorials on Dart language on youtube.
+* I looked into tutorials on Dart language on YouTube.
 * I also started a short course on Pluralsight about creating a connected app with Flutter.
 * During the tutorials, I tried the code myself on Android Studio.
 
