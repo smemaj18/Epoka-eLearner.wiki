@@ -1,8 +1,14 @@
+# Week 6
+
+* Discussed and decided to work with Firebase database.
+* I create a test application using Firebase database
+
+
 # Week 4
 
 * Discussed the requirements together with the other group members.
 * Created an idea of how the application will look like.
-* I have been researching how to connect flutter with PHP Mysql rest API and I have reached to create a Note app
+* I have been researching how to connect flutter with PHP MySql rest API and I have reached to create a Note app
 
 
 # Week 3
