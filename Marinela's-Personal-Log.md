@@ -1,3 +1,12 @@
+
+# Week 6
+* Worked on a questionnaire directed both to Students and Professors, to collect more up to date data for the Project.
+* Discussed different ideas for the design of the Mobile-App.
+* Started to create screens for the Courses and Documents Section on front-end.  
+
+# Week 5 
+* Midterm Week 
+
 # Week 4 
 
 * Discussed on the meeting about the requirements of the project together with the other group members.
