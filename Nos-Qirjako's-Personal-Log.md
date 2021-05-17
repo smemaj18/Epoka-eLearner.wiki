@@ -1,3 +1,7 @@
+# **Week 7**
+* Discussed about the grades and attendance screens.
+* I looked into some tutorials on how to create tables in flutter
+
 # **Week 6**
 * I chose to work on profile, grades and attendance front end.
 * Finished the profile screen
@@ -6,7 +10,7 @@
 # **Week 4**
 * Discussed about the requirements
 * Talked about the idea of applications, the number of pages and some sketches
-* I looked into some tutorials with Dart language on youtube.
+* I looked into some tutorials with Dart language on YouTube.
 
 # **Week 3**
 
