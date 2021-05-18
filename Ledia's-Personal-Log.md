@@ -1,3 +1,18 @@
+### **WEEK 7** 
+* Discussed about the questioner's questions and changed some of them 
+* Decided on including a notes screen in our application
+* Watched tutorials and looked at source codes related to the notes screen
+
+
+
+### **WEEK 6** 
+* Divided the screens each of us had to create
+* Created the login page front end 
+* Created the homepage of the application for the students' screen
+
+
+
+
 ### **WEEK 4**
 * This week I watched many tutorials on flutter more about front end, since I am part of the front end team.
 * I have practiced tutorials and tried some samples, but nothing too concrete until the sketches are ready.
