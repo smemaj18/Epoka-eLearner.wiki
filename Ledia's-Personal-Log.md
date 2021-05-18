@@ -1,7 +1,14 @@
+### **WEEK 8** 
+* This week we discussed about the diagrams and decided which one each of us would take care of.
+* My assignment is to work on the Use Case diagram.
+* On the side I will finish also the code of the To-do list.
+
+
+
 ### **WEEK 7** 
 * Discussed about the questioner's questions and changed some of them 
-* Decided on including a notes screen in our application
-* Watched tutorials and looked at source codes related to the notes screen
+* Decided on including a to-do list screen in our application
+* Watched tutorials and looked at source codes related to the todo screen
 
 
 
