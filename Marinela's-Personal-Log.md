@@ -1,3 +1,15 @@
+# Week 8 
+* I worked with the Screens representing Documents and Courses section.
+* Watched tutorials and looked up information related the Documents and Courses screens.
+* This week we discussed about the diagrams and each of us decided on which one to work.
+* I was assigned to worked on the Data Flow Diagrams.
+
+# Week 7
+* Discussed about the questionnaire, edited some questions and added some others. 
+* Finished all the preparation needed for the questionnaire.
+* Contacted our Class President regarding the Epoka e-mail of the third year students.
+* Contacted the Dean of Students regarding the Epoka e-mail of the student and 
+  Professors.
 
 # Week 6
 * Worked on a questionnaire directed both to Students and Professors, to collect more up to date data for the Project.
