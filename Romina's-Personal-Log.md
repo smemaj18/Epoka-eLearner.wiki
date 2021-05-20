@@ -1,3 +1,18 @@
+# Week 8
+* This week we discussed about the diagrams and decided which one each of us would take care of.
+* My assignment is to work on the Use Case diagram.
+* On the side I will finish also the code of the To-do list.
+
+# WEEK 7
+* Discussed about the questioner's questions and changed some of them
+* Decided on including a to-do list screen in our application
+* Watched tutorials and looked at source codes related to the todo screen
+
+# Week 6
+* Divided the screens each of us had to create
+* Created the login page front end
+* Created the homepage of the application for the students' screen
+
 # Week 4
 * Discussed the requirements together with the other group members.
 * Created an idea of how the application will look like.
