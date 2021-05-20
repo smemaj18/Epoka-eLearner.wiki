@@ -3,7 +3,7 @@
 * My assignment is to work on the state diagram.
 * On the side I will finish also the code of timetable and transport.
 
-# WeeK 7
+# Week 7
 * Discussed about the questioner's questions and changed some of them
 * Decided on including a to-do list screen in our application
 * Watched tutorials and looked at source codes related to the todo screen
