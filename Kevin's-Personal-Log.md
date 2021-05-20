@@ -1,7 +1,19 @@
+# Week 8
+
+* This week we discussed about the diagrams and decided which one each of us would take care of.
+* My assignment is to work on the Class diagram.
+* Created User table in the database.
+
+# Week 7
+
+* Connected our app with the Firebase database.
+* Fixed some bugs at the main and profile.
+
+
 # Week 6
 
-* Discussed and decided to work with Firebase database.
-* I create a test application using Firebase database
+* Discussed and decided to work with the Firebase database.
+* I create a test application using the Firebase database
 
 
 # Week 4
@@ -18,8 +30,8 @@
 
 # Week 2
 
-* Decided on the name of the project - **Epoka eLearner**
-* Opened a github account.
+* Decided on the name of the project - **Epoka eLearning**
+* Opened a GitHub account.
 * Assigned a task to each member.
 * Discussed some of the functions we want the application to have. 
 
@@ -28,5 +40,5 @@
 
 * Decided on the leader.
 * We agreed on two topics regarding the project's ideas that were discussed.
-* Decided to work with Django framework.
+* Decided to work with the Django framework.
 * Assigned work to each member to learn git and follow the starting tutorials on Django.
