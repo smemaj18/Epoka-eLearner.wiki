@@ -7,7 +7,7 @@
 # Week 7
 
 * Connected our app with the Firebase database.
-* Fixed some bugs at the main and profile.
+* Fixed some bugs at the main and profile files.
 
 
 # Week 6
