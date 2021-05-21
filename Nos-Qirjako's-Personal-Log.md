@@ -1,3 +1,10 @@
+# **Week 8**
+* This week we discussed about the diagrams and decided which one each of us would take care of.
+* I chose the work on the activity diagram. 
+* Finished the attendance screen.
+* Finished the grades screen.
+
+
 # **Week 7**
 * Discussed about the grades and attendance screens.
 * I looked into some tutorials on how to create tables in flutter
@@ -32,6 +39,6 @@
 
 * Decided that the leader of the group will be Sonia 
 * We talked about the programming languages and framework
-* Decided on using Django framework and HTML, CSS and JS as frontend
+* Decided on using Django framework and HTML, CSS and JS as front end
 * Each member's task for this week was learning about git
 * Two topics were discussed as project ideas
