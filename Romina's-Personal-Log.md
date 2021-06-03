@@ -1,3 +1,10 @@
+# WEEK 10
+* This week I will be working on front-end to create the screens I've been asked to.
+* I am creating ideas for the sketch and then will move on to the code.
+
+# WEEK 9
+* This week I worked on and finished the Use Case diagram.
+
 # Week 8
 * This week we discussed about the diagrams and decided which one each of us would take care of.
 * My assignment is to work on the state diagram.
