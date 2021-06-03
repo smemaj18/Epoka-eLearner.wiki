@@ -1,3 +1,13 @@
+
+
+## Week 9
+* I am improving the ER Diagram and the relational schema.
+* I worked on the To do list to try and make it functional using Firebase.
+
+## Week 8
+* I continued working on the diagrams.
+* Specifically I worked on the ER Diagram and the relational schema.
+
 ## Week 7
 * This week I worked on the sketches for the application.
 * I also uploaded the completed first draft of the requirements specifications and I added the user case scenarios.
