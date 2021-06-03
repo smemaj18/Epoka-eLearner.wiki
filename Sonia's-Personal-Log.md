@@ -1,4 +1,6 @@
-
+## Week 10
+* Finished the To do list application.
+* Working on the Firebase storage for document upload.
 
 ## Week 9
 * I worked on the To do list to try and make it functional using Firebase.
