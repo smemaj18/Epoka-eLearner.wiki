@@ -1,3 +1,13 @@
+# **Week 10**
+* This week I finished the activity diagram of the curses, attendance and grades.
+* Working on timetable activity diagram.
+
+
+
+# **Week 9**
+* This week I worked on the activity diagram of the login and profile.
+
+
 # **Week 8**
 * This week we discussed about the diagrams and decided which one each of us would take care of.
 * I chose the work on the activity diagram. 
