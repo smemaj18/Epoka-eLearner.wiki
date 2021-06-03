@@ -1,7 +1,6 @@
 
 
 ## Week 9
-* I am improving the ER Diagram and the relational schema.
 * I worked on the To do list to try and make it functional using Firebase.
 
 ## Week 8
