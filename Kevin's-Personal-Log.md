@@ -1,3 +1,16 @@
+# Week 11
+
+* Connecting the grades and attendance screens with the database.   
+
+# Week 10
+
+* Created the authentication of the users login
+* Connected the profile screen with the database so every student can see their own information.  
+
+# Week 9
+
+* Research on how to link the authentication with the database. 
+
 # Week 8
 
 * This week we discussed about the diagrams and decided which one each of us would take care of.
