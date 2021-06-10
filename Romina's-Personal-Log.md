@@ -1,3 +1,6 @@
+# Week 11
+* Been working on the diagrams.Specifically in States.
+
 # Week 10
 * This week I will be working on front-end to create the screens I've been asked to.
 * I am creating ideas for the sketch and then will move on to the code.
