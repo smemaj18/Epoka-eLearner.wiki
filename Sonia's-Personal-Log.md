@@ -1,3 +1,8 @@
+## Week 11
+* Worked on the transport and timetable screens.
+* Worked on the news feed.
+* Working on the courses and documents, creating a firebase storage for document upload. 
+
 ## Week 10
 * Finished the To do list application.
 * Working on the Firebase storage for document upload.
