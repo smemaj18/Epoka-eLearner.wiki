@@ -1,6 +1,12 @@
+### **WEEK 11**
+* Finished the screen of the advisor and connected the screens to each other.
+* Started working on the documentation.
+
+
 ### **WEEK 10**
 * This week I will be working on front-end to create the screens of the advisor.
 * I am creating ideas for the sketch and then will move on to the code.
+
 
 ### **WEEK 9**
 * This week I worked on and finished the Use Case diagram.
