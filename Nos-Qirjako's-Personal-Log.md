@@ -1,3 +1,6 @@
+# **Week 12**
+* Worked on the adviser and documents activity diagrams.
+
 # **Week 11**
 * This week I finished timetable, transport, Finance and To-Do List activity diagrams.
 * Helped the group with some screens.
