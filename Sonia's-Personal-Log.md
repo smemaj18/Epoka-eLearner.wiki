@@ -1,3 +1,8 @@
+## Week 12
+* Fixed some issues on the code.
+* Finished some screens. 
+* Finished the Requirements Specification Document.
+
 ## Week 11
 * Worked on the transport and timetable screens.
 * Worked on the news feed.
