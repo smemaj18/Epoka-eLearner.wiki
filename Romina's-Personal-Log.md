@@ -1,3 +1,7 @@
+# Week 12
+* Finished some screens.
+* Helped on the Requirements Specification Document.
+
 # Week 11
 * Been working on the diagrams.Specifically in States.
 
